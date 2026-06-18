@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>s.chellappa — Biography</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 id="site-name">s.chellappa</h1>
+        <button id="theme-toggle" aria-label="Toggle theme">Toggle Theme</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero-left">
+          <h2 id="hero-title">Hi — I'm <span id="name">s.chellappa</span></h2>
+          <p id="tagline">A short tagline or one-line description about you.</p>
+          <p id="intro">I'm 17 and currently studying engineering. I enjoy problem-solving, building small projects, and learning new technologies, and I'm particularly interested in coding.</p>
+          <p>
+            <a class="btn" href="#contact">Contact me</a>
+            <a class="btn ghost" href="#projects">Projects</a>
+          </p>
+        </div>
+        <div class="hero-right">
+          <img src="photo.jpg" alt="s.chellappa photo" class="avatar-img" />
+        </div>
+      </section>
+
+      <section id="about">
+        <h3>About</h3>
+        <p>I'm a 17-year-old engineering student focused on learning practical skills and working on hands-on projects. I enjoy coding, electronics, and applying theory to real-world problems.</p>
+      </section>
+
+      <section id="skills">
+        <h3>Skills</h3>
+        <ul class="skills-list">
+          <li>Coding</li>
+          <li>Electronics</li>
+          <li>Problem Solving</li>
+          <li>Pencil Art</li>
+        </ul>
+      </section>
+
+      <section id="projects">
+        <h3>Projects</h3>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h4>Project Title</h4>
+            <p>Short description of the project and technologies used.</p>
+            <a href="#">View</a>
+          </article>
+          <article class="project-card">
+            <h4>Project Title</h4>
+            <p>Short description of the project and technologies used.</p>
+            <a href="#">View</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h3>Contact</h3>
+        <p>You can reach me at <a id="email" href="mailto:chellappasukumar@gmail.com">chellappasukumar@gmail.com</a></p>
+        <form id="contact-form">
+          <label>
+            Name
+            <input name="name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="footer-year"></span> <span id="footer-name">s.chellappa</span></div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
